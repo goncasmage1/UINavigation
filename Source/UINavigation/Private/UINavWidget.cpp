@@ -1924,7 +1924,7 @@ void UUINavWidget::NavigatedTo(UUINavComponent* NavigatedToComponent, const bool
 		return;
 	}
 
-	if (IsForcingNavigation() || (CurrentComponent != NavigatedToComponent && CurrentComponent != nullptr))
+	if (IsValid(CurrentComponent) && IsValid(NavigatedToComponent) && (IsForcingNavigation() || CurrentComponent != NavigatedToComponent))
 	{
 		const bool bFinishInstantly = HoveredComponent == NavigatedToComponent && CurrentComponent->ParentWidget == NavigatedToComponent->ParentWidget;
 		UpdateNavigationVisuals(NavigatedToComponent, !bHoverRestoredNavigation, /*bBypassForcedNavigation*/ false, bFinishInstantly);
