@@ -22,10 +22,12 @@
 			"LoadingPhase": "PreDefault",
 			"WhitelistPlatforms": [
 				"Win64",
-				"Linux"
+				"Linux",
+				"IOS",
+				"Android",
+				"Mac"
 			],
 			"BlacklistPlatforms": [
-				"IOS"
 			]
 		},
 		{
