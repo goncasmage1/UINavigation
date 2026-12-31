@@ -26,14 +26,19 @@
 				"IOS",
 				"Android",
 				"Mac"
-			],
-			"BlacklistPlatforms": [
 			]
 		},
 		{
 			"Name": "UINavigationEditor",
 			"Type": "Editor",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "Default",
+			"WhitelistPlatforms": [
+				"Win64",
+				"Linux",
+				"IOS",
+				"Android",
+				"Mac"
+			]
 		}
 	],
 	"Plugins": [
